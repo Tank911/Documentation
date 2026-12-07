@@ -3,7 +3,6 @@ layout: default
 title: Tips
 permalink: /ai-character-chat/tips/
 ---
-# Tips
 
 ## General:
 * Adding some *example dialogue* in the character description/instruction or initial messages is often the best way to influence how they speak.
