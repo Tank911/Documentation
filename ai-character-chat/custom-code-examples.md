@@ -3,7 +3,6 @@ layout: default
 title: Custom Code Examples
 permalink: /ai-character-chat/custom-code-examples/
 ---
-# Custom Code Examples
 
 **Note**: The examples on this page use `oc.generateText({instruction:"...", startWith:"..."})`, as explained on the [Custom Code]({{ '/ai-character-chat/custom-code/' | relative_url }}) page.
 
