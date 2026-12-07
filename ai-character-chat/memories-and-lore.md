@@ -3,7 +3,6 @@ layout: default
 title: Memories and Lore
 permalink: /ai-character-chat/memories-and-lore/
 ---
-# Memories and Lore
 If you have summaries enabled in your character settings, then your character will automatically start to create "memories" once the thread/convo gets long enough. Before each reply your character will search its memories for anything that might be relevant to the reply that it's about to write.
 
 You can see the "search queries" that were used by your character when generating a message by tapping the brain icon that appears when you hover your mouse over a message (or when tapping the message on mobile).
