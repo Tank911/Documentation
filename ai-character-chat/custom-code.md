@@ -3,7 +3,6 @@ layout: default
 title: Custom Code
 permalink: /ai-character-chat/custom-code/
 ---
-# Custom Code
 
 > **Tip**: Use the "Copy page" button to copy all this text, and paste it to an AI, and tell it to write whatever functionality you want for your character.
 
