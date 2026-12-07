@@ -6,8 +6,8 @@
   items:
     - title: OC
       items:
-         - title: Luli
-            url: /guides/OC/luli/
+        - title: Luli
+          url: /guides/OC/luli/
 - title: other
   items:
     - title: JPEG to PNG Converter
