@@ -3,7 +3,6 @@ layout: default
 title: Message Styling
 permalink: /ai-character-chat/message-styling/
 ---
-# Message Styling
 
 In the character editor there's an input for "message style" which is the default "styling" applied to each message. The 'syntax' you should use is CSS, but since most people don't know the CSS language, I'll make it easy by documenting some common stylizations that people might want to make below. If something is missing, submit a request for it using the feedback button and I'll add a section for it here.
 
