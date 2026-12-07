@@ -1,0 +1,9 @@
+---
+layout: null
+---
+[
+{%- assign docs = site.pages | where_exp: "p", "p.title and p.search != false" -%}
+{%- for p in docs -%}
+  {"title": {{ p.title | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "content": {{ p.content | strip_html | strip_newlines | truncate: 800 | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]

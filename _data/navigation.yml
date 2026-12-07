@@ -1,0 +1,34 @@
+- title: Tank 911
+  items:
+    - title: Overview
+      url: /
+- title: Guides
+  items:
+    - title: OC
+      items:
+         - title: Luli
+            url: /guides/OC/luli/
+- title: other
+  items:
+    - title: JPEG to PNG Converter
+      url: /other/jpeg-to-png/
+- title: AI Character Chat
+  items:
+    - title: Overview
+      url: /ai-character-chat/
+    - title: 💡 Tips
+      url: /ai-character-chat/tips/
+    - title: 🎭 Instruction and Reminder
+      url: /ai-character-chat/instruction-and-reminder/
+    - title: 💬 Initial Messages
+      url: /ai-character-chat/initial-messages/
+    - title: 🧠 Memories and Lore
+      url: /ai-character-chat/memories-and-lore/
+    - title: 🎨 Message Styling
+      url: /ai-character-chat/message-styling/
+    - title: 🧩 Custom Code
+      url: /ai-character-chat/custom-code/
+    - title: 🧪 Custom Code Examples
+      url: /ai-character-chat/custom-code-examples/
+    - title: 🐍 Running Python Code
+      url: /ai-character-chat/running-python-code/

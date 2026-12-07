@@ -1,0 +1,21 @@
+title: Tank 911 Documentation
+description: Documentation for Tank 911, built with Jekyll.
+author: Tank 911
+url: "https://tank911.github.io"        # e.g. https://docs.example.com
+baseurl: "/Documentation"    # e.g. /docs if hosted in a subfolder
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

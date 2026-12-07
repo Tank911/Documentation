@@ -1,0 +1,13 @@
+{% assign flat = "" | split: "" %}
+{% for section in site.data.navigation %}{% for item in section.items %}{% assign flat = flat | push: item %}{% endfor %}{% endfor %}
+{% for item in flat %}
+  {% if item.url == page.url %}
+    {% assign i = forloop.index0 %}
+    {% assign prev_i = i | minus: 1 %}
+    {% assign next_i = i | plus: 1 %}
+    <nav class="pager" aria-label="Previous and next page">
+      {% if i > 0 %}<a class="prev" href="{{ flat[prev_i].url | relative_url }}">Previous: {{ flat[prev_i].title }}</a>{% else %}<span></span>{% endif %}
+      {% if next_i < flat.size %}<a class="next" href="{{ flat[next_i].url | relative_url }}">Next: {{ flat[next_i].title }}</a>{% endif %}
+    </nav>
+  {% endif %}
+{% endfor %}

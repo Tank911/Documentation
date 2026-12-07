@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="https://raw.githubusercontent.com/Tank911/BetterTT/refs/heads/main/1000073473.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JPEG to PNG Converter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-no.css">
+</head>
+<body>
+<main>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="topbar">
+    <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">Menu</button>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <div class="search">
+      <input id="search-input" type="search" placeholder="Search docs" aria-label="Search docs" autocomplete="off">
+      <ul id="search-results" hidden></ul>
+    </div>
+  </header>
+
+  <div class="shell">
+    {% include sidebar.html %}
+    <main id="content">
+      <article>
+        {% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
+        {{ content }}
+      </article>
+      {% include pager.html %}
+    </main>
+  </div>
+
+  <h1>JPEG to PNG</h1>
+  <p class="sub">Convert images right in your browser. Files never leave your device.</p>
+
+  <div id="drop" tabindex="0" role="button" aria-label="Choose JPEG files">
+    <strong>Drop JPEG files here</strong>
+    <span>or tap to choose (multiple allowed)</span>
+    <input id="file" type="file" accept="image/jpeg,.jpg,.jpeg" multiple hidden>
+  </div>
+
+  <ul id="list"></ul>
+  <div id="msg"></div>
+  <p><button id="clear" class="ghost" hidden>Clear all</button></p>
+  <footer>Tip: each PNG is saved one at a time. (or 10 time)</footer>
+</main>
+
+<script src="main.js"></script>
+<script>window.SEARCH_URL = "{{ '/search.json' | relative_url }}";</script>
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>
