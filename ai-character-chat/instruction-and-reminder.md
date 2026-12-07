@@ -3,7 +3,6 @@ layout: default
 title: Instruction and Reminder
 permalink: /ai-character-chat/instruction-and-reminder/
 ---
-# Instruction and Reminder
 A character's **instruction/role** is the main way to define/describe the character. It tells the AI how to speak and behave. It can be reasonably long - up to maybe 500 words, but you should still try to be as concise as possible. You could go up to 1000 words if you *really* need to, but it'll reduce the AI's ability to remember stuff in the chat. If you can describe your character well using only 100 words, then there's no reason to use more than that. Use **[lorebooks]({{ '/ai-character-chat/memories-and-lore/' | relative_url }})** (in the character editor) if you need to tell the AI a lot of info about the character/world/etc. - you can add thousands of paragraphs of text using the "lore" feature.
 
 The **reminder** message should be significantly shorter than the instruction/role. Probably keep it under 100 words. It's basically a small "hidden" message that's placed within the chat thread, *right* before the AI's next response. This can have a powerful influence on the AI's behavior because of its proximity to what the AI is about to write next. It's hard for the AI to ignore it. If it's too long, it can disrupt the flow of the conversation and "distract" the AI too much - with great power comes great responsibility. It's okay to leave the reminder message blank, and sometimes that will work best.
