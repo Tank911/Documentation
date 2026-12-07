@@ -3,7 +3,6 @@ layout: default
 title: Initial Messages
 permalink: /ai-character-chat/initial-messages/
 ---
-# Initial Messages
 Initial messages are great for helping the AI get into character. The format of the initial messages (explained in this document) allows you to:
 
 * **Hide initial messages from the user**: In case you have many messages that would be annoying for the user to see every time they start a new conversation with the character.
